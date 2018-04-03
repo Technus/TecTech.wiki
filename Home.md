@@ -1,3 +1,5 @@
+#[TecTech Wiki]()
+
 Official wiki for [TecTech](https://github.com/Technus/TecTech/) mod by [@Technus](https://github.com/Technus/)
 
 ![Icon](https://github.com/JALGATeam/TecTechWiki/blob/master/resources/images/TecTechIconSmall.png)
