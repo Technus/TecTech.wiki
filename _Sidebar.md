@@ -6,8 +6,8 @@
 * Use cases
 ### 2. Functionality
 * Multiblock base
-* EM machinery
-* Data Machinery
+* Elemental machinery
+* Data machinery
 * Parametrization
 * Construction
 * Front rotation
@@ -16,22 +16,22 @@
 * Casings
 * Debug sides
 ### 5. Items
+* Multiblock machine blueprint
+* Front rotation scrench
+* GT EU meter
 * Parametrizer memory card
 * EM Scan storage 
-* Front rotation scrench
-* Multiblock machine blueprint
-* GT EU meter
 ### 6. Pipes
 * Optical cable
 * Quantum "tunnel"
 ### 7. Hatches
-* Elemental
 * Multiple ampere
 * Parametrizer
-* Uncertainty resolver
 * Optical
 * Computer rack
 * Object holder
+* Uncertainty resolver
+* Elemental
 * Creative maintenance
 ### 8. Single block machines
 * Owner detector
@@ -40,19 +40,19 @@
 * Debug structure writer
 * Reactor simulator 
 ### 9. Multiple block machines
+* Microwave grinder
 * Active transformer
+* Energy infuser
 * Network switch
 * Quantum computer
-* Microwave grinder
+* Research station
 * Data bank
 * Matter quantizers and dequantizers
-* Matter junction
 * Essentia quantizers and dequantizers
+* Matter junction
 * Elemental scanner
-* Research station
-* Collider
-* Energy infuser
 * Quantum processing machine
+* Collider
 * Matter assembler
 * Elemental stabilizer
 * Wormhole
