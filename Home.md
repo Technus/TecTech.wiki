@@ -5,7 +5,7 @@ Official wiki for [TecTech](https://github.com/Technus/TecTech/) mod by [@Technu
 
 This repository contains various information about the mod. Including mechanics descriptions, use cases and tips.
 
-## [Table of contents](wiki#table-of-contents)
+## [Table of contents](#table-of-contents)
 
 ### 1. EM
 * What is it?
