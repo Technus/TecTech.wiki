@@ -1,6 +1,6 @@
 ## [Table of contents](#table-of-contents)
 
-### 1. EM
+### 1. Elemental Matter
 * What is it?
 * Handling
 * Use cases
