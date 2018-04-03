@@ -1,4 +1,4 @@
-## [Table of contents](_Sidebar)
+## [Table of contents]()
 
 ### 1. Elemental Matter
 * What is it?
