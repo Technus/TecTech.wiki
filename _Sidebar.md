@@ -5,12 +5,12 @@
 * Handling
 * Use cases
 ### 2. Functionality
-* Multiblock base
-* Elemental machinery
-* Data machinery
-* Parametrization
-* Construction
 * Front rotation
+* Construction
+* Parametrization
+* Multiblock base
+* Data machinery
+* Elemental machinery
 ### 3. Blocks and casings
 * Hint blocks
 * Casings
