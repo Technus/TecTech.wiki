@@ -1,4 +1,4 @@
-#[TecTech Wiki]()
+# [TecTech Wiki]()
 
 Official wiki for [TecTech](https://github.com/Technus/TecTech/) mod by [@Technus](https://github.com/Technus/)
 
