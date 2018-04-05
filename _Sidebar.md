@@ -11,7 +11,7 @@
 * Multiblock base
 * Data machinery
 * Elemental machinery
-### 3. Blocks and casings
+### 3. [Blocks and casings](Blocks-and-casings)
 * Hint blocks
 * Casings
 * Debug sides
