@@ -4,6 +4,6 @@
 
 ![](resources/images/hints.jpg)
 
-### Casings
+### Casings and other blocks
 
 ![](resources/images/blocks.gif)
