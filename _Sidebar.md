@@ -1,4 +1,4 @@
-## [Home](_home)
+## [Home](Home)
 
 ### 1. Elemental Matter
 * What is it?
