@@ -1,10 +1,10 @@
 ## [Home](Home)
 
-### 1. Elemental Matter
+### 1. [Elemental matter](Elemental-matter)
 * What is it?
 * Handling
 * Use cases
-### 2. Functionality
+### 2. [Functionality](Functionality)
 * Front rotation
 * Construction
 * Parametrization
@@ -15,16 +15,16 @@
 * Hint blocks
 * Casings
 * Debug sides
-### 5. Items
+### 5. [Items](Items)
 * Multiblock machine blueprint
 * Front rotation scrench
 * GT EU meter
 * Parametrizer memory card
 * EM Scan storage 
-### 6. Pipes
+### 6. [Pipes](Pipes)
 * Optical cable
 * Quantum "tunnel"
-### 7. Hatches
+### 7. [Hatches](Hatches)
 * Multiple ampere
 * Parametrizer
 * Optical
@@ -33,13 +33,13 @@
 * Uncertainty resolver
 * Elemental
 * Creative maintenance
-### 8. Single block machines
+### 8. [Single block machines](Single-block-machines)
 * Owner detector
 * Data reader
 * Debug power generator
 * Debug structure writer
 * Reactor simulator 
-### 9. Multiple block machines
+### 9. [Multiple block machines](Multiple-block-machines)
 * Microwave grinder
 * Active transformer
 * Energy infuser
@@ -59,9 +59,9 @@
 * Decay generator
 * Annihilation generator
 * Black hole generator
-### 10. Commands
+### 10. [Commands](Commands)
 * list_em
 * give_em
-### 11. API
+### 11. [API](API)
 * Multiblock additions
 * Elemental matter
