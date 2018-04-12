@@ -2,10 +2,10 @@
 
 ### What is it?
 
-![](resources/images/emContent.jpg)
+![](resources/images/emContent.png)
 
 ### Handling
 
-![](resources/images/handling.jpg)
+![](resources/images/handling.png)
 
 ### Use cases
