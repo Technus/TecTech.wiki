@@ -9,3 +9,4 @@
 ![](resources/images/handling.png)
 
 ### Use cases
+![](resources/images/usage.png)
