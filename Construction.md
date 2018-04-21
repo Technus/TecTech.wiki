@@ -17,7 +17,8 @@ Types of hatches that might occur:
 * **Classic Maintenance** - Maintenance hatch
 * **Energy IO** - Energy/Dynamo (and most likely their multiple ampere versions
 * **Elemental** - Elemental Input/Output/Overflow Output
-* **Elemental** Muffler - Elemental Overflow Output
+* **Elemental Muffler** - Elemental Overflow Output
+* **Data** - Master/Slave optical connectors
 
 etc. **Classic** refers to **simple** hatches, **Elemental** refers to **EM** related hatches.
 
