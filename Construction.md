@@ -1,4 +1,4 @@
-Construction interface on the capable multiblock controllers can be triggered by using the "Multiblock Machine Blueprint" on them.
+Construction interface on the capable multiblock controllers can be triggered by using the "_**Multiblock Machine Blueprint**_" on them.
 
 Amount of held blueprints can affect the result. If a machine has multiple blueprints they should be accesible by requiring the least amount of blueprints.
 
