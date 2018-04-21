@@ -20,6 +20,7 @@ Types of hatches that might occur:
 * **Elemental Muffler** - Elemental Overflow Output
 * **Data** - Master/Slave optical connectors
 
-etc. **Classic** refers to **simple** hatches, **Elemental** refers to **EM** related hatches. **Numbers** correspond to count of **dots** on the hint blocks. The hints should also tell if there is any replacement casing just like shown above.
+etc. **Classic** refers to **simple** hatches, **Elemental** refers to **EM** related hatches. 
+**Numbers** correspond to count of **dots** on the hint blocks. The hints should also tell if there is any replacement casing just like shown above.
 
 In creative mode shift+use actually builds the part of the structure that cannot be replaced by hatches.
