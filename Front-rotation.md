@@ -2,4 +2,4 @@ This simple functionality allows to rotate the front panel of the multiblocks, w
 
 ![](resources/images/front%20rotation.jpg)
 
-This is done by using the "_**Front Rotation Scrench**_" on capable machines.
+This is done by using the "_**Front Rotation Scrench**_"![](resources/images/itemFrontRotate.png) on capable machines.
