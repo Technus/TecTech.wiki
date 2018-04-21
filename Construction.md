@@ -1,4 +1,4 @@
-Construction interface on the capable multiblock controllers can be triggered by using the "Multiblock Machine Blueprint" on them.
+Construction interface on the capable multiblock controllers can be triggered by using the "_**Multiblock Machine Blueprint**_" on them.
 
 Amount of held blueprints can affect the result. If a machine has multiple blueprints they should be accesible by requiring the least amount of blueprints.
 
@@ -8,13 +8,15 @@ On the picture above construction plan with different amount of blueprints held 
 
 After the blueprint is used hints will appear, they will include floating phantom blocks, and chat messages.
 
+![](resources/images/text%20construction.jpg)
+
 Types of hatches that might occur:
 
-Classic - Item/Fluid Input/Output, Maintenance, Energy/Dynamo (and most likely their multiple ampere versions)
-CLassic Muffler - Muffler
-Classic Maintenance - Maintenance hatch
-Energy IO - Energy/Dynamo (and most likely their multiple ampere versions
-Elemental - Elemental Input/Output/Overflow Output
-Elemental Muffler - Elemental Overflow Output
+* **Classic** - Item/Fluid Input/Output, Maintenance, Energy/Dynamo (and most likely their multiple ampere versions)
+* **CLassic Muffler** - Muffler
+* **Classic Maintenance** - Maintenance hatch
+* **Energy IO** - Energy/Dynamo (and most likely their multiple ampere versions
+* **Elemental** - Elemental Input/Output/Overflow Output
+* **Elemental** Muffler - Elemental Overflow Output
 
-etc. Classic refers to simple hatches, Elemental refers to EM related hatches.
+etc. **Classic** refers to **simple** hatches, **Elemental** refers to **EM** related hatches.
