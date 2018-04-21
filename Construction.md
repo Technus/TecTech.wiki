@@ -20,3 +20,5 @@ Types of hatches that might occur:
 * **Elemental** Muffler - Elemental Overflow Output
 
 etc. **Classic** refers to **simple** hatches, **Elemental** refers to **EM** related hatches.
+
+In creative mode shift+use actually builds the part of the structure that cannot be replaced by hatches.
