@@ -6,7 +6,7 @@
 * Use cases
 ### 2. [Functionality](Functionality)
 * [Front rotation](Front-rotation)
-* Construction
+* [Construction](Construction)
 * Parametrization
 * Multiblock base
 * Data machinery
