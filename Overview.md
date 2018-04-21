@@ -7,3 +7,5 @@ Highly inconvienient to operate, not visible to naked eye.
 "Realistically" decaying. 
 
 Opening new possibilities, mechanics and more **enjoyable pain**.
+
+Covers elemental paricles, hadrons, atoms and thaumcraft essentia.
