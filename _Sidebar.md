@@ -5,9 +5,9 @@
 * Handling
 * Use cases
 ### 2. [Functionality](Functionality)
-* Multiblock base
 * [Front rotation](Front-rotation)
 * [Construction](Construction)
+* Multiblock base
 * Parametrization
 * Data machinery
 * Elemental machinery
