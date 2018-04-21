@@ -8,6 +8,8 @@ On the picture above construction plan with different amount of blueprints held 
 
 After the blueprint is used hints will appear, they will include floating phantom blocks, and chat messages.
 
+![](resources/images/text%20construction.jpg)
+
 Types of hatches that might occur:
 
 Classic - Item/Fluid Input/Output, Maintenance, Energy/Dynamo (and most likely their multiple ampere versions)
