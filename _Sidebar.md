@@ -5,7 +5,7 @@
 * Handling
 * Use cases
 ### 2. [Functionality](Functionality)
-* Front rotation
+* [Front rotation](Front-rotation)
 * Construction
 * Parametrization
 * Multiblock base
