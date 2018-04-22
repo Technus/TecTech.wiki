@@ -14,6 +14,9 @@
 
 Elemental Output - Quantum Tunnels (up to 16) - Elemental Input
 
+Coloration needs to be consistent over a connection, no color is not a color. Only straight lines are permitted.
+
+
 ### Simple Routing setup:
 
 ![](resources/images/simple%20setup.jpg)
