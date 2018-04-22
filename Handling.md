@@ -12,7 +12,7 @@
 
 ![](resources/images/handling.png)
 
-Elemental Output - Quantum Tunnels (up to 16) - Elemental Input
+Elemental Output - Quantum Tunnels (up to 16, optional) - Elemental Input
 
 Coloration needs to be consistent over a connection, no color is not a color. Only straight lines are permitted. Active hatches (and machines) have different animated textures.
 
