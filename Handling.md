@@ -1,4 +1,4 @@
-Basics of EM handling include:
+### Basics of EM handling include:
 
 * **Quantization** - Process of encapsulating matter in EM form
 * **Elemental Overflow Output Hatch** - Excess matter is safely dumped into subspace (that is if the overflow can keep up)
@@ -8,13 +8,13 @@ Basics of EM handling include:
 * **Elemental Input Hatch** - Machines can intake trough Elemental Inputs
 * **Dequantization** - Process of decapsulating back to regular form
 
-Simple Tunnel connection:
+### Simple Tunnel connection:
 
 ![](resources/images/handling.png)
 
 Elemental Output - Quantum Tunnels up to 16 - Elemental Input
 
-Simple Routing setup:
+### Simple Routing setup:
 
 ![](resources/images/simple%20setup.jpg)
 
