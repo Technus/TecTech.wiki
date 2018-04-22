@@ -1,4 +1,4 @@
-**Elemental matter - EM**
+### **Elemental matter - EM**
 
 Matter stored in quantum confinement. 
 
@@ -10,7 +10,8 @@ Opening new possibilities, mechanics and more **enjoyable pain**.
 
 Covers elemental particles, hadrons, atoms and thaumcraft essentia.
 
-Every particle has it's properties:
+### Every particle has it's properties:
+
 * **Mass** - in eV/(c^2)
 * **Charge** - in 1/3 e
 * **Type** - Anti/Matter, hadron/atom/lepton/etc.
