@@ -24,4 +24,4 @@ etc. **Classic** refers to **simple** hatches, **Elemental** refers to **EM** re
 
 **Numbers** correspond to count of **dots** on the hint blocks. The hints should also tell if there is any replacement casing just like shown above.
 
-In creative mode shift+use actually builds part of the structure that can not be replaced by hatches.
+### In creative mode shift+use actually builds part of the structure that can not be replaced by hatches.
