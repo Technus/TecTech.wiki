@@ -1,0 +1,9 @@
+Basics of EM handling include:
+
+* **Quantization** - Process of encapsulating matter in EM form
+* **Elemental Overflow Output Hatch** - Excess matter is safely dumped into subspace (that is if the overflow can keep up)
+* **Elemental Output Hatch** - Machines output trough Elemental Outputs
+* **Quantum Tunnel** - EM can be transported trough tunnels (optional since outputs can face inputs directly)
+* **Matter Junction** - Multiblock machine that allows routing of its inputs to chosen outputs
+* **Elemental Input Hatch** - Machines can intake trough Elemental Inputs
+* **Dequantization** - Process of decapsulating back to regular form
