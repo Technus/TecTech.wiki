@@ -2,7 +2,7 @@
 
 ### 1. [Elemental matter](Elemental-matter)
 * [Overview](Overview)
-* Handling
+* [Handling](Handling)
 * Use cases
 ### 2. [Functionality](Functionality)
 * [Front rotation](Front-rotation)
