@@ -12,7 +12,7 @@
 
 ![](resources/images/handling.png)
 
-Elemental Output - Quantum Tunnels up to 16 - Elemental Input
+Elemental Output - Quantum Tunnels (up to 16) - Elemental Input
 
 ### Simple Routing setup:
 
@@ -20,3 +20,6 @@ Elemental Output - Quantum Tunnels up to 16 - Elemental Input
 
 Quantizer - Matter Junction - Dequantizer
 (Classic hatches skipped)
+
+### Disclaimer:
+Dissasembling quantum confinement equipment in which is use might result in spontaneous combustion.
