@@ -22,7 +22,7 @@ Coloration needs to be consistent over a connection, no color is not a color. On
 
 Quantizer - Matter Junction - Dequantizer (Classic hatches skipped)
 
-Parameters inside the matter junction need to be set correctly, each EM hatch (while any EM machine checks it's structure) is assigned an ID. Over flow outputs are placed on all of the machines to prevent them from exploding in case the inputs/outputs contain too much matter, or when the output cannot be placed anywhere.
+Parameters inside the matter junction need to be set correctly, each EM hatch (while any EM machine checks it's structure) is assigned an ID. Overflow outputs are placed on all of the machines to prevent them from exploding in case the inputs/outputs contain too much matter, or when the output cannot be placed anywhere.
 
 ### Disclaimer:
 Dissasembling quantum confinement equipment which is use might result in component rich exhaust.
