@@ -8,4 +8,4 @@ Highly inconvienient to operate, not visible to naked eye.
 
 Opening new possibilities, mechanics and more **enjoyable pain**.
 
-Covers elemental paricles, hadrons, atoms and thaumcraft essentia.
+Covers elemental particles, hadrons, atoms and thaumcraft essentia.
