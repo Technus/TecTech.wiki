@@ -22,4 +22,4 @@ Quantizer - Matter Junction - Dequantizer
 (Classic hatches skipped)
 
 ### Disclaimer:
-Dissasembling quantum confinement equipment in which is use might result in spontaneous combustion.
+Dissasembling quantum confinement equipment which is use might result in spontaneous combustion.
