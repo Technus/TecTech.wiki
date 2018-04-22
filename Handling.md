@@ -7,3 +7,16 @@ Basics of EM handling include:
 * **Matter Junction** - Multiblock machine that allows routing of its inputs to chosen outputs
 * **Elemental Input Hatch** - Machines can intake trough Elemental Inputs
 * **Dequantization** - Process of decapsulating back to regular form
+
+Simple Tunnel connection:
+
+![](resources/images/handling.png)
+
+Elemental Output - Quantum Tunnels up to 16 - Elemental Input
+
+Simple Routing setup:
+
+![](resources/images/simple%20setup.jpg)
+
+Quantizer - Matter Junction - Dequantizer
+(Classic hatches skipped)
