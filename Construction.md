@@ -10,7 +10,7 @@ After the blueprint is used hints will appear, they will include floating phanto
 
 ![](resources/images/text%20construction.jpg)
 
-Types of hatches that might occur:
+### Types of hatches that might occur:
 
 * **Classic** - Item/Fluid Input/Output, Maintenance, Energy/Dynamo (and most likely their multiple ampere versions)
 * **CLassic Muffler** - Muffler
