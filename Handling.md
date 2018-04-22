@@ -22,4 +22,4 @@ Quantizer - Matter Junction - Dequantizer
 (Classic hatches skipped)
 
 ### Disclaimer:
-Dissasembling quantum confinement equipment which is use might result in component rich exhaust or unscheduled rapid dissasembly.
+Dissasembling quantum confinement equipment which is use might result in component rich exhaust.
