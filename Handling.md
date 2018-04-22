@@ -16,13 +16,13 @@ Elemental Output - Quantum Tunnels (up to 16) - Elemental Input
 
 Coloration needs to be consistent over a connection, no color is not a color. Only straight lines are permitted.
 
-
 ### Simple Routing setup:
 
 ![](resources/images/simple%20setup.jpg)
 
-Quantizer - Matter Junction - Dequantizer
-(Classic hatches skipped)
+Quantizer - Matter Junction - Dequantizer (Classic hatches skipped)
+
+Parameters inside the matter junction need to be set correctly, each hatch (while the machine checks it's structure) is assigned an ID.
 
 ### Disclaimer:
 Dissasembling quantum confinement equipment which is use might result in component rich exhaust.
