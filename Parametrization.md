@@ -23,10 +23,10 @@ Each parametrizer can read a pair of numbers from the controller and send a pair
 2. **0** (second row) buttons change the pointer to Point at **Output Number 0** and also move the pointer around
 3. **1** (third row) buttons change the pointer to Point at **Output Number 1** and also move the pointer around
 4. **S C T I/F** (fourth row) this buttons have multiple functions:
-  * S - sets the current bit at the pointed position
-  * C - clears the current bit at the pointed position
-  * T - toggles the current bit at the pointed position
-  * I/F - switches between Integer and Float mode
+    * S - sets the current bit at the pointed position
+    * C - clears the current bit at the pointed position
+    * T - toggles the current bit at the pointed position
+    * I/F - switches between Integer and Float mode
 
 ### Disclaimer - holding shift while pressing buttons alters their behavior, experiment with them to learn more.
 
