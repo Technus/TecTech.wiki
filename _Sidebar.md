@@ -61,7 +61,7 @@
 * Black hole generator
 ### 10. [Commands](Commands)
 * [Listings](Listings)
-* give_em
+* [Debug](Debug)
 * [Convert](Convert)
 ### 11. [API](API)
 * Multiblock additions
