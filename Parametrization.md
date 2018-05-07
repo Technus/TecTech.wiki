@@ -11,6 +11,8 @@ Each parametrizer can read a pair of numbers from the controller and send a pair
 ## Parametrizer Manual:
 ![](resources/images/parametrizer.png)
 
+Arrows signify if the number is downloaded or uploaded to the Multiblock Controller.
+
 1. **ID** (first row) buttons affect **which ID** is selected
 2. **0** (second row) buttons affect the **Output Number 0**
 3. **1** (third row) buttons affect the **Output Number 1**
@@ -18,6 +20,10 @@ Each parametrizer can read a pair of numbers from the controller and send a pair
 
 ## Parametrizer X Manual:
 ![](resources/images/parametrizerX.png)
+
+Pointer at the bottom can be decoded like so:
+* First 2 numbers - which number is the target
+* Next 2 numbers - which bit is pointed
 
 1. **ID** (first row) buttons affect **which ID** is selected
 2. **0** (second row) buttons change the pointer to Point at **Output Number 0** and also moves the pointer around
@@ -28,6 +34,6 @@ Each parametrizer can read a pair of numbers from the controller and send a pair
     * T - toggles the current bit at the pointed position
     * I/F - switches between Integer and Float mode
 
-### Disclaimer - holding shift while pressing buttons alters their behavior, experiment with them to learn more.
+### Disclaimer - holding shift while pressing buttons alters their behavior, experiment with them to learn more. To easily convert an Integer or Float to its binary form u can use the available command.
 
 
