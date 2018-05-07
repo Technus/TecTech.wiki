@@ -1,4 +1,4 @@
-## Listing EM
+## List EM
 ### list_em
 
 Lists available classes of EM matter.
