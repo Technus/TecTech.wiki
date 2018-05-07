@@ -1,4 +1,4 @@
-This commands require TecTech to be running in debug mode. Debug mode can be enabled in settings.
+This commands require **TecTech** to be running in **debug mode**. Debug mode can be enabled in settings.
 
 ## Give EM
 ### give_em [energy] [amount] [classOrID] ([amount] [classOrID] <) 
