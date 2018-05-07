@@ -11,7 +11,7 @@ Each parametrizer can read a pair of numbers from the controller and send a pair
 ## Parametrizer Manual:
 ![](resources/images/parametrizer.png)
 
-Arrows signify if the number is downloaded or uploaded to the Multiblock Controller.
+Arrows signify if the number is downloaded from or uploaded to the Multiblock Controller.
 
 1. **ID** (first row) buttons affect **which ID** is selected
 2. **0** (second row) buttons affect the **Output Number 0**
