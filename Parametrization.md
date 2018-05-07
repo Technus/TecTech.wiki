@@ -34,6 +34,7 @@ Pointer at the bottom can be decoded like so:
     * T - toggles the current bit at the pointed position
     * I/F - switches between Integer and Float mode
 
-### Disclaimer - holding shift while pressing buttons alters their behavior, experiment with them to learn more. To easily convert an Integer or Float to its binary form u can use the available command.
+## Disclaimer
+Holding shift while pressing buttons alters their behavior, experiment with them to learn more. To easily convert an Integer or Float to its binary form u can use the available command.
 
 
