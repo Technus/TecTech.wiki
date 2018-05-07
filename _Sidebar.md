@@ -62,6 +62,7 @@
 ### 10. [Commands](Commands)
 * list_em
 * give_em
+* [Convert](Convert)
 ### 11. [API](API)
 * Multiblock additions
 * Elemental matter
