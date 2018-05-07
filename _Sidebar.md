@@ -7,7 +7,7 @@
 ### 2. [Functionality](Functionality)
 * [Front rotation](Front-rotation)
 * [Construction](Construction)
-* Parametrization
+* [Parametrization](Parametrization)
 * Multiblock base
 * Data machinery
 * Elemental machinery
