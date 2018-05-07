@@ -20,8 +20,8 @@ Each parametrizer can read a pair of numbers from the controller and send a pair
 ![](resources/images/parametrizerX.png)
 
 1. **ID** (first row) buttons affect **which ID** is selected
-2. **0** (second row) buttons change the pointer to Point at **Output Number 0** and also move the pointer around
-3. **1** (third row) buttons change the pointer to Point at **Output Number 1** and also move the pointer around
+2. **0** (second row) buttons change the pointer to Point at **Output Number 0** and also moves the pointer around
+3. **1** (third row) buttons change the pointer to Point at **Output Number 1** and also moves the pointer around
 4. **S C T I/F** (fourth row) this buttons have multiple functions:
     * S - sets the current bit at the pointed position
     * C - clears the current bit at the pointed position
