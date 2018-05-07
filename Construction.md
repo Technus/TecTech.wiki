@@ -19,8 +19,7 @@ After the blueprint is used hints will appear, they will include floating phanto
 * **Elemental** - Elemental Input/Output/Overflow Output
 * **Elemental Muffler** - Elemental Overflow Output
 * **Data** - Master/Slave optical connectors
-
-etc. 
+* etc. 
 
 **Classic** refers to **simple** hatches, **Elemental** refers to **EM** related hatches. 
 
