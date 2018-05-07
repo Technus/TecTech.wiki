@@ -60,7 +60,7 @@
 * Annihilation generator
 * Black hole generator
 ### 10. [Commands](Commands)
-* [Listings](Listings)
+* [Listing](Listing)
 * [Debug](Debug)
 * [Convert](Convert)
 ### 11. [API](API)
