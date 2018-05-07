@@ -23,7 +23,7 @@ Arrows signify if the number is downloaded (Inputted) from or uploaded (Outputte
 
 Pointer at the bottom can be decoded like so:
 * First 2 numbers - which number is the target
-* Next 2 numbers - which bit is pointed
+* Next 2 numbers - which bit is pointed, hex formatted
 
 1. **ID** (first row) buttons affect **which ID** is selected
 2. **0** (second row) buttons change the pointer to Point at **Output Number 0** and also moves the pointer around
