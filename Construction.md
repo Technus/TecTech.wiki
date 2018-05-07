@@ -10,7 +10,7 @@ After the blueprint is used hints will appear, they will include floating phanto
 
 ![](resources/images/text%20construction.jpg)
 
-### Types of hatches that might occur:
+## Types of hatches that might occur:
 
 * **Classic** - Item/Fluid Input/Output, Maintenance, Energy/Dynamo (and most likely their multiple ampere versions)
 * **CLassic Muffler** - Muffler
@@ -25,4 +25,5 @@ After the blueprint is used hints will appear, they will include floating phanto
 
 **Numbers** correspond to count of **dots** on the hint blocks. The hints should also tell if there is any replacement casing just like shown above.
 
-### In creative mode shift+use actually builds part of the structure that can not be replaced by hatches.
+## Disclaimer
+In creative mode shift+use actually builds part of the structure that can not be replaced by hatches.
