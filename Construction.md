@@ -20,7 +20,9 @@ After the blueprint is used hints will appear, they will include floating phanto
 * **Elemental Muffler** - Elemental Overflow Output
 * **Data** - Master/Slave optical connectors
 
-etc. **Classic** refers to **simple** hatches, **Elemental** refers to **EM** related hatches. 
+etc. 
+
+**Classic** refers to **simple** hatches, **Elemental** refers to **EM** related hatches. 
 
 **Numbers** correspond to count of **dots** on the hint blocks. The hints should also tell if there is any replacement casing just like shown above.
 
