@@ -32,7 +32,7 @@ Pointer at the bottom can be decoded like so:
     * S - sets the current bit at the pointed position
     * C - clears the current bit at the pointed position
     * T - toggles the current bit at the pointed position
-    * I/F - switches between Integer and Float mode
+    * I/F - copies both from input (input feed)
 
 ## Disclaimer
 Holding shift while pressing buttons alters their behavior, experiment with them to learn more. To easily convert an Integer or Float to its binary form you can use the available commands.
