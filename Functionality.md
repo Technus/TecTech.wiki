@@ -2,11 +2,11 @@
 
 ### Front rotation
 
-![](resources/images/frontRotation.png)
+![](resources/images/frontRotation.jpg)
 
 ### Construction
 
-![](resources/images/construction.png)
+![](resources/images/construction.jpg)
 
 ### Parametrization
 
