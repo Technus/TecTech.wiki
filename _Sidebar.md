@@ -19,6 +19,7 @@
 ### 8. Single block machines
 * [Owner detector](Owner-detector)
 * [Data reader](Data-reader)
+* [Buck converter](Buck-converter)
 * Debug power generator
 * Debug structure writer
 * Reactor simulator 
