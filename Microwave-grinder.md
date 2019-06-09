@@ -1,4 +1,4 @@
-A big microwave oven that lacks one side... Might cause conical damage. Read the microwave over manual!
+A big microwave oven that lacks one side... Might cause conical damage. Read the microwave oven manual!
 
 # GRINDS MOBS!!!
 
