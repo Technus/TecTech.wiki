@@ -21,7 +21,7 @@
 * [Owner detector](Owner-detector)
 * [Data reader](Data-reader)
 * [Buck converter](Buck-converter)
-* Debug power generator
+* [Debug power generator](Debug-power-generator)
 * [Debug structure writer](Debug-structure-writer)
 * Reactor simulator 
 ### 9. Multiple block machines
