@@ -1,1 +1,0 @@
-Visually projects data read from GT Data stick and Data orb. Functionality expandable trough API.
