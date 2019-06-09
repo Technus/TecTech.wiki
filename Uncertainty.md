@@ -15,3 +15,7 @@ If you take a closer look at the LEDs you will notice that they have 2 shades on
 In the example i have highlighted the effect range of 2 focal points.
 
 Buttons on the sides are used to pickup and replace 2 uncertain values.
+
+
+### Disclaimer:
+Sometimes it might be impossible to balance the focal points. Try waiting or replacing the hatch if u dare. (Yes this is a feature.)
