@@ -42,7 +42,7 @@
 * Decay generator
 * Annihilation generator
 * Black hole generator
-### 10. [Commands](Commands)
+### 10. Commands
 * [Listing](Listing)
 * [Debug](Debug)
 * [Convert](Convert)
