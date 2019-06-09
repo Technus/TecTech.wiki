@@ -32,6 +32,7 @@
 * [Matter junction](Matter-junction)
 * [Elemental scanner](Elemental-scanner)
 * [Quantum processing machine](Quantum-processing-machine)
+    * [Behaviors](Behaviors)
 * [Collider](Collider)
 * [Matter assembler](Matter-assembler)
 * [Elemental stabilizer](Elemental-stabilizer)
