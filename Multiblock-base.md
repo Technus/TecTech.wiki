@@ -1,15 +1,16 @@
 The multiblock base consists of multiple components. Certain features can be missing from the base controller when there is no need for them to exist or if they are disabled.
 
-![](resources/images/multiblockBaseLabeled.png)
-
+## Multiblock common functionality
+* **Power Pass** - Allows connected dynamo hatches to take power from controller and distribute it, just like the active transformer does.
+* **Save Void** - Enabling this moves all EM from input and output hatches to overflow hatches. Which allows the machine to be disassembled more easily.
 ## Multiblock Controller GUI
+
+![](resources/images/multiblockBaseLabeled.png)
 
 1. **Parameters** - They are the way of the controller to communicate with player and parameter hatches. Lights indicate status but more detailed information can be seen when moused over. The tooltip contains ID in form of HatchID:ParameterNumber:Direction, Current Status, Current Value, and Short Description.
 2. **Uncertainty status** - This 9 blocks indicate uncertainty stays of the machine. If the lights are on, this machine requires uncertainty resolver hatch.
 3. **Control buttons** - Starting from top:
-    * **Power Pass** - Allows connected dynamo hatches to take power from controller and distribute it, just like the active transformer does.
-    * **Save Void** - Enabling this moves all EM from input and output hatches to overflow hatches. Which allows the machine to be disassembled more easily.
+    * **Power Pass** - Toggles Power Pass.
+    * **Save Void** - Toggles Safe Void.
     * **Power Switch** - Soft Mallet with your finger...
 4. **Old fashioned input slot** - Yes GregTech machines also have this.
-
-## Multiblock common functionality
