@@ -13,28 +13,9 @@
 * [Construction](Construction)
 * [Parametrization](Parametrization)
 ### 3. [Blocks and casings](Blocks-and-casings)
-* Hint blocks
-* Casings
-* Debug sides
 ### 5. [Items](Items)
-* Multiblock machine blueprint
-* Front rotation scrench
-* GT EU meter
-* Parametrizer memory card
-* EM Scan storage 
 ### 6. [Pipes](Pipes)
-* Optical cable
-* Quantum "tunnel"
 ### 7. [Hatches](Hatches)
-* Multiple ampere
-* Laser
-* Parametrizer
-* Optical
-* Computer rack
-* Object holder
-* Uncertainty resolver
-* Elemental
-* Creative maintenance
 ### 8. [Single block machines](Single-block-machines)
 * Owner detector
 * Data reader
