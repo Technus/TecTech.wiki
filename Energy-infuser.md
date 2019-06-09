@@ -2,5 +2,4 @@ Incredibly fast charger. It has some losses but can be used to charge batteries 
 
 
 ### Disclaimer:
-Only uses the one input slot inside the controller.
-Disables itself when no work has been done in last cycle.
+Only uses the one input slot inside the controller. Disables itself when no work has been done in last cycle.
