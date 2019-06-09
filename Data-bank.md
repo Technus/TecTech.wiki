@@ -1,4 +1,4 @@
-This machine allows to interface the Assembly line with more data sticks holding recipes.
+This machine allows to interface the Assembly line with more data sticks that hold recipes.
 
 ### Usage
 
