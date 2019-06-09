@@ -1,0 +1,1 @@
+A multiblock with only Power Pass functionality, use it to route power around your base.
