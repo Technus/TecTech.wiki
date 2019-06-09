@@ -1,1 +1,0 @@
-Emits redstone signal if the one who placed it is online.
