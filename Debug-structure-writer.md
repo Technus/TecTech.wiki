@@ -1,0 +1,1 @@
+A block to automatically generate multiblock structure checker template for use in my API.
