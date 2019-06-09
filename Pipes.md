@@ -1,5 +1,3 @@
-## Pipes
-
 ### Optical cable
 
 Used to transport data around. Read [Data machinery](Data-machinery) for more details.
