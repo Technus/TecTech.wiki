@@ -2,4 +2,4 @@ This machine allows to interface the Assembly line with more data sticks holding
 
 ### Usage
 
-Build it, plonk some Data Access hatches for storage, and Item Data output(s). Connect to assembly line via optical fiber and Item Data input instead of Data Access hatch.
+Build it, plonk some Data Access hatches for storage, and Data Bank Master Connector(s). Connect to assembly line via optical fiber and Assembly line Slave Connector instead of Data Access hatch.
