@@ -5,12 +5,12 @@
 * [Handling](Handling)
 * Use cases
 ### 2. [Functionality](Functionality)
+* [Multiblock base](Multiblock-base)
+    * Data machinery
+    * Elemental machinery
 * [Front rotation](Front-rotation)
 * [Construction](Construction)
 * [Parametrization](Parametrization)
-* [Multiblock base](Multiblock-base)
-* Data machinery
-* Elemental machinery
 ### 3. [Blocks and casings](Blocks-and-casings)
 * Hint blocks
 * Casings
