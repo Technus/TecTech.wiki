@@ -1,1 +1,0 @@
-A regular GT transformer but with high throughput.
