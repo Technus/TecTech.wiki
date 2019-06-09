@@ -2,7 +2,7 @@ The multiblock base consists of multiple components. Certain features can be mis
 
 ## Multiblock common functionality
 
-* **Multiple Ampere and Laser Compatibility** - to ease power distribution.
+* **Multiple Ampere and Laser Hatches Compatibility** - to ease power distribution.
 * **Power Pass** - Allows connected dynamo hatches to take power from controller and distribute it, just like the active transformer does (and that is why the controller always need it in recipe if that function is enabled...).
 * **Save Void** - Enabling this moves all EM from input and output hatches to overflow hatches. Which allows the machine to be disassembled more easily.
 * **Constructable Interface** - Allows to visualize the structure with blueprints (there is API to implement that for any block).
