@@ -11,6 +11,4 @@ Simple data routing is done by making a Master -> (Optical Fiber up to 1000 bloc
 
 ## Disclaimer:
 
-Not all multiblocks can connect to each other. For instance you cannot mix Data link Types.
-Optical fiber can not be split or merged. 
-All blocks in the transmission line must be painted to the same color.
+Not all multiblocks can connect to each other. For instance you cannot mix Data link Types. Optical fiber can not be split or merged. All blocks in the transmission line must be painted to the same color.
