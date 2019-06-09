@@ -17,6 +17,7 @@
 ### 6. [Pipes](Pipes)
 ### 7. [Hatches](Hatches)
 ### 8. Single block machines
+* [Wet transformer](Wet-transformer)
 * [Owner detector](Owner-detector)
 * [Data reader](Data-reader)
 * [Buck converter](Buck-converter)
