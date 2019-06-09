@@ -18,7 +18,7 @@
 ### 7. [Hatches](Hatches)
 ### 8. Single block machines
 * [Owner detector](Owner-detector)
-* Data reader
+* [Data reader](Data-reader)
 * Debug power generator
 * Debug structure writer
 * Reactor simulator 
