@@ -1,5 +1,3 @@
-## Hatches
-
 ### Multiple ampere
 
 ### Parametrizer
