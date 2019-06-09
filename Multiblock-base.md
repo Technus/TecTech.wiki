@@ -1,7 +1,7 @@
 The multiblock base consists of multiple components. Certain features can be missing from the base controller when there is no need for them to exist or if they are disabled.
 
 ## Multiblock common functionality
-* **Power Pass** - Allows connected dynamo hatches to take power from controller and distribute it, just like the active transformer does.
+* **Power Pass** - Allows connected dynamo hatches to take power from controller and distribute it, just like the active transformer does (and that is why the controller always need it in recipe if that function is enabled...).
 * **Save Void** - Enabling this moves all EM from input and output hatches to overflow hatches. Which allows the machine to be disassembled more easily.
 ## Multiblock Controller GUI
 
