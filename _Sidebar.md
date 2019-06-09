@@ -24,6 +24,7 @@
 * [Energy infuser](Energy-infuser)
 * [Network switch](Network-switch)
 * [Quantum computer](Quantum-computer)
+    * [Components](Components)
 * [Research station](Research-station)
 * [Data bank](Data-bank)
 * [Matter quantizers and dequantizers](Matter-quantizers-and-dequantizers)
