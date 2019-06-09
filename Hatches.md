@@ -4,7 +4,7 @@ Advanced version of GT hatches, allow multiple amperes input output. They includ
 
 ### Laser
 
-Advanced version on Multiple ampere hatches. Used together with Laser Vacuum Pipes allow for great power transmission capability. Hatches have upkeep equal to their amperage. 
+Advanced version on Multiple ampere hatches. Used together with Laser Vacuum Pipes allow for great power transmission capability. Hatches have upkeep equal to their amperage. Make sure the Source and Target tier matches.
 
 ### Parametrizer
 
@@ -33,3 +33,7 @@ Include all elemental input, output and overflow output hatches. For more inform
 ### Creative maintenance
 
 Since fixing is HARD!
+
+### Creative data
+
+Since computing is HARD!
