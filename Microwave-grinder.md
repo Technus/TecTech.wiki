@@ -1,5 +1,4 @@
-A big microwave oven that lacks one side... Might cause conical damage. Read the microwave oven manual!
-
+A big microwave oven that lacks one side... Might cause conical damage.
 # GRINDS MOBS!!!
 
 ## COOKS LOOT!!!
@@ -7,3 +6,6 @@ A big microwave oven that lacks one side... Might cause conical damage. Read the
 ### AND COLLECTS IT!!!
 
 # HAYO!!!
+
+### Disclaimer:
+Read the microwave oven manual!
