@@ -17,7 +17,7 @@
 ### 6. [Pipes](Pipes)
 ### 7. [Hatches](Hatches)
 ### 8. Single block machines
-* Owner detector
+* [Owner detector](Owner-detector)
 * Data reader
 * Debug power generator
 * Debug structure writer
