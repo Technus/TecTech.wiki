@@ -12,6 +12,7 @@
 * [Front rotation](Front-rotation)
 * [Construction](Construction)
 * [Parametrization](Parametrization)
+* [Uncertainty](Uncertainty)
 ### 3. [Blocks and casings](Blocks-and-casings)
 ### 5. [Items](Items)
 ### 6. [Pipes](Pipes)
