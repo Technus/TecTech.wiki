@@ -7,8 +7,10 @@ An extension to base multiblock is DataPacket compatibility. Some blocks additio
 
 ## Simple Setup:
 
-Simple data routing is done by making a Master->(Optical Fiber up to 1000 blocks length)->Slave Connection. 
+Simple data routing is done by making a Master -> (Optical Fiber up to 1000 blocks length) -> Slave Connection. 
 
 ## Disclaimer:
 
 Not all multiblocks can connect to each other. For instance you cannot mix Data link Types.
+Optical fiber can not be split or merged. 
+All blocks in the transmission line must be painted to the same color.
