@@ -1,0 +1,1 @@
+Imagine a configurable step-down (higher tier to any lower tier) EU transformer.
