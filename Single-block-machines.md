@@ -1,5 +1,3 @@
-## Single block machines
-
 ### Owner detector
 
 ### Data reader
