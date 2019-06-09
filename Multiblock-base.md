@@ -3,6 +3,7 @@ The multiblock base consists of multiple components. Certain features can be mis
 ![](resources/images/multiblockBaseLabeled.png)
 
 ## Multiblock Controller Base
+
 1. **Parameters** - They are the way of the controller to communicate with player and parameter hatches. Lights indicate status but more detailed information can be seen when moused over. The tooltip contains ID in form of HatchID:ParameterNumber:Direction, Current Status, Current Value, and Short Description.
 2. **Uncertainty status** - This 9 blocks indicate uncertainty stays of the machine. If the lights are on, this machine requires uncertainty resolver hatch.
 3. **Control buttons** - Starting from top:
@@ -10,3 +11,5 @@ The multiblock base consists of multiple components. Certain features can be mis
     * **Save Void** - Enabling this moves all EM from input and output hatches to overflow hatches. Which allows the machine to be disassembled more easily.
     * **Power Switch** - Soft Mallet with your finger...
 4. **Old fashioned input slot** - Yes GregTech machines also have this.
+
+## Multiblock common functionality
