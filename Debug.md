@@ -42,4 +42,4 @@ Spawns **Debug EM container** containing the defined EM. Last **<** is optional
 * **27** - primitive ID: Photon
 
 ## Disclaimer
-Listings of classes and ids are available under [Listing](Listing) command.
+Listings of classes and ids are available under [Listing command](Listing).
