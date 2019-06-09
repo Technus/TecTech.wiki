@@ -7,9 +7,9 @@ The multiblock base consists of multiple components. Certain features can be mis
 
 ![](resources/images/multiblockBaseLabeled.png)
 
-1. **Parameters** - They are the way of the controller to communicate with player and parameter hatches. Lights indicate status but more detailed information can be seen when moused over. The tooltip contains ID in form of HatchID:ParameterNumber:Direction, Current Status, Current Value, and Short Description.
+1. **Parameters** - They are the way of the controller to communicate with player and parameter hatches. Lights indicate status but more detailed information can be seen when moused over. The tool tip contains ID in form of HatchID:ParameterNumber:Direction, Current Status, Current Value, and Short Description.
 2. **Uncertainty status** - This 9 blocks indicate uncertainty stays of the machine. If the lights are on, this machine requires uncertainty resolver hatch.
-3. **Control buttons** - Starting from top:
+3. **Control buttons** - Buttons might change their behavior and appearance depending on machine but usually they work like this, starting from top:
     * **Power Pass** - Toggles Power Pass.
     * **Save Void** - Toggles Safe Void.
     * **Power Switch** - Soft Mallet with your finger...
