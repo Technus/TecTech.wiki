@@ -1,8 +1,8 @@
 Other extension is Elemental Matter (**EM**) compatibility. It allows certain machines to interface with EM input, output and overflow output hatches.
 
-## Simple Setup:
+## Simple EM transmission Setup:
 
 Requires Output and Overflow Output -> (Quantum Tunnel up to 16 blocks) -> Input and Overflow Output.
 
 ## Disclaimer
-[EM Handling](Handling)
+IT is advised to read [EM Handling](Handling).
