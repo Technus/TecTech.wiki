@@ -26,6 +26,7 @@
 * Quantum "tunnel"
 ### 7. [Hatches](Hatches)
 * Multiple ampere
+* Laser
 * Parametrizer
 * Optical
 * Computer rack
