@@ -1,5 +1,3 @@
-## Items
-
 ### Multiblock machine blueprint
 
 Used to show blueprint of a compatible multiblock structure. Read [Multiblock construction](Construction) for more details.
