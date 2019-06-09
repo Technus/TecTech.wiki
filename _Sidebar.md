@@ -16,14 +16,7 @@
 ### 5. [Items](Items)
 ### 6. [Pipes](Pipes)
 ### 7. [Hatches](Hatches)
-### 8. Single block machines
-* [Wet transformer](Wet-transformer)
-* [Owner detector](Owner-detector)
-* [Data reader](Data-reader)
-* [Buck converter](Buck-converter)
-* [Debug power generator](Debug-power-generator)
-* [Debug structure writer](Debug-structure-writer)
-* Reactor simulator 
+### 8. [Single block machines](Single-block-machines)
 ### 9. Multiple block machines
 * Microwave grinder
 * Active transformer
