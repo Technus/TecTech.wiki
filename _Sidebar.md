@@ -16,13 +16,13 @@
 ### 5. [Items](Items)
 ### 6. [Pipes](Pipes)
 ### 7. [Hatches](Hatches)
-### 8. [Single block machines](Single-block-machines)
+### 8. Single block machines
 * Owner detector
 * Data reader
 * Debug power generator
 * Debug structure writer
 * Reactor simulator 
-### 9. [Multiple block machines](Multiple-block-machines)
+### 9. Multiple block machines
 * Microwave grinder
 * Active transformer
 * Energy infuser
