@@ -15,6 +15,7 @@
 * [Uncertainty](Uncertainty)
 ### 3. [Blocks and casings](Blocks-and-casings)
 ### 5. [Items](Items)
+* [Ender Fluid Link Cover](Ender-Fluid-Link-Cover)
 ### 6. [Pipes](Pipes)
 ### 7. [Hatches](Hatches)
 ### 8. [Single block machines](Single-block-machines)
